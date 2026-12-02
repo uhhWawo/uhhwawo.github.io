@@ -1,5 +1,4 @@
-// Asset loader keeps layout stable while local images resolve.
-document.querySelectorAll('img[data-src]').forEach((img) => {
+=document.querySelectorAll('img[data-src]').forEach((img) => {
   const src = img.getAttribute('data-src');
   if (!src) return;
 
